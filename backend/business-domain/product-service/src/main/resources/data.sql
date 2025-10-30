@@ -1,0 +1,2 @@
+INSERT INTO PRODUCT_CATEGORY(name) VALUES ('Electronics');
+INSERT INTO PRODUCT_CATEGORY(name) VALUES ('Accessories');
